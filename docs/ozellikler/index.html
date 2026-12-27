@@ -4,234 +4,143 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="Now5xPxrOuB2wj3a2NfiiqLnlZWloico8uXRCIv5dWs" />
-  <title>Haxora Özellik Rehberi</title>
-  <meta name="description" content="Maç Merkezi, klip editörü, oyuncu sıralaması, antrenman botları, yerel susturma, Spotify kontrolü ve Haxora’nın tüm özellikleri." />
-  <meta name="theme-color" content="#213c4f" />
+  <title>Haxora Özellikleri</title>
+  <meta name="description" content="Haxora’da Maç Merkezi, klipler, sıralama, odalar, antrenman botları, yerel susturma ve ayarlar nasıl kullanılır." />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="canonical" href="https://nycr0x.github.io/Haxora-haxball-client/ozellikler/" />
   <link rel="icon" href="../site/Haxora_Icon.png" type="image/png" />
   <link rel="apple-touch-icon" href="../site/Haxora_Icon.png" />
   <meta property="og:site_name" content="Haxora" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="tr_TR" />
-  <meta property="og:title" content="Haxora Özellik Rehberi" />
-  <meta property="og:description" content="Maç Merkezi, klip paylaşımı, oyuncu sıralaması, antrenman ve Haxora’nın diğer özellikleri." />
+  <meta property="og:title" content="Haxora Özellikleri" />
+  <meta property="og:description" content="Haxora’da Maç Merkezi, klipler, sıralama, odalar, antrenman botları, yerel susturma ve ayarlar nasıl kullanılır." />
   <meta property="og:url" content="https://nycr0x.github.io/Haxora-haxball-client/ozellikler/" />
   <meta property="og:image" content="https://nycr0x.github.io/Haxora-haxball-client/site/screens/match-center.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" />
-  <script>try{if(localStorage.getItem("haxora-site-theme")==="light")document.documentElement.setAttribute("data-theme","light");}catch(e){}</script>
-  <link rel="stylesheet" href="../site/style.css?v=34" />
+  <script>(function(){var t=null;try{t=localStorage.getItem("haxora-site-theme");}catch(e){}if(t!=="light"&&t!=="dark")t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);})();</script>
+  <link rel="stylesheet" href="../site/style.css?v=37" />
 </head>
 <body>
   <a class="skip-link" href="#top">İçeriğe geç</a>
 
-  <header class="site-header">
-    <div class="wrap header-row">
-      <a class="wordmark" href="../">
-        <img src="../site/Haxora_Icon.png" width="30" height="30" alt="" />
-        <span class="wordmark-text">
-          <span class="wordmark-name">HAXORA</span>
-          <span class="wordmark-sub">özellik rehberi</span>
-        </span>
-      </a>
-
-      <nav class="site-nav" id="primary-nav" aria-label="Ana menü">
-        <a class="nav-link" href="../ozellikler/" aria-current="page">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-          Özellikler
-        </a>
-        <a class="nav-link" href="../kurulum/">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-          Kurulum
-        </a>
-        <a class="nav-link" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
-          Sürümler
-        </a>
-        <a class="nav-link" href="https://github.com/nycr0x/Haxora-haxball-client">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
-          GitHub
-        </a>
-      </nav>
-
-      <div class="header-controls">
-        <button type="button" class="icon-btn" data-theme-toggle aria-label="Açık temaya geç" title="Açık temaya geç" aria-pressed="false">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16Z" fill="currentColor" stroke="none"/></svg>
-        </button>
-        <a class="lang-pill" href="../en/" lang="en" hreflang="en" title="English">EN</a>
-        <a class="top-download" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">
-          <span>İndir</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
-        </a>
-        <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-controls="primary-nav" aria-expanded="false" aria-label="Menüyü aç">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        </button>
+  <header class="top">
+    <div class="wrap">
+      <div class="bar">
+        <a class="name" href="../"><img src="../site/Haxora_Icon.png" width="40" height="40" alt="" />Haxora</a>
+        <nav aria-label="Site">
+          <a href="../ozellikler/" aria-current="page">Özellikler</a>
+          <a href="../kurulum/">Kurulum</a>
+          <a data-release-link href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Sürüm notları</a>
+          <a href="https://github.com/nycr0x/Haxora-haxball-client">GitHub</a>
+          <a href="../en/" lang="en" hreflang="en">English</a>
+        </nav>
+      </div>
+      <div class="intro">
+        <div class="lead">
+          <h1>Özellikler</h1>
+          <p>Haxora’daki ekranlar ve nasıl kullanıldıkları.</p>
+          <ul class="jump">
+            <li><a href="#mac-merkezi">Maç Merkezi ve klipler</a></li>
+            <li><a href="#siralama">Sıralama ve profil</a></li>
+            <li><a href="#odalar">Odalar ve arkadaşlar</a></li>
+            <li><a href="#antrenman">Antrenman</a></li>
+            <li><a href="#ayarlar">Görünüm ve ayarlar</a></li>
+          </ul>
+        </div>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="page-intro">
-      <div class="wrap">
-        <p class="breadcrumb"><a href="../">Haxora</a> / Özellikler</p>
-        <h1>Haxora özellik rehberi</h1>
-        <p class="lead">Maç kayıtları, klip editörü, oyuncu sıralaması, botlu antrenman ve masaüstü istemci araçlarının tamamına nasıl ulaşacağını buradan incele.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap guide-layout">
-        <nav class="guide-nav" aria-label="Özellik rehberi">
-          <div class="guide-nav-title">Bölümler</div>
-          <a href="#mac-merkezi">Maç Merkezi ve klipler</a>
-          <a href="#siralama">Sıralama ve profil</a>
-          <a href="#odalar">Odalar ve arkadaşlar</a>
-          <a href="#antrenman">Antrenman</a>
-          <a href="#ayarlar">Görünüm ve ayarlar</a>
-        </nav>
-
-        <div class="guide-article">
-          <section class="doc-group" id="mac-merkezi">
-            <span class="section-kicker amber">01 / Maç Merkezi &amp; Klipler</span>
-            <h2>Maç Merkezi ve klipler</h2>
-            <p>Ana menüden Maç Merkezi’ni (Beta) aç. Oynadığın maçlar ve yerelde sakladığın kesitler ayrı sekmelerde durur.</p>
-            <dl class="feature-details">
-              <div>
-                <dt>Bir kaydı yeniden izle ve analiz et</dt>
-                <dd><strong>Maçlar</strong> listesinden karşılaşmayı seç, <strong>Kayıt dosyası aç</strong> ile <code>.hbr2</code> yükle veya arkadaşının <code>MAC-XXXXXX</code> kodunu gir. Zaman çizelgesindeki gol işaretlerine tek tıkla atlayabilir; oynatıcının altında top hâkimiyeti, şut, xG, pas, kurtarış ve dokunuş tablosunu görebilirsin.</dd>
-              </div>
-              <div>
-                <dt>Kesit al ve anlık yakala</dt>
-                <dd>Zaman çizelgesindeki sarı tutamaçları veya <strong>Son 5 / 10 / 15 / 30 sn</strong> düğmelerini kullanarak aralığı seç ve <strong>Önizle</strong> ile kontrol et. Maç sırasında <kbd>R</kbd> tuşu son 15 saniyeyi doğrudan kaydeder.</dd>
-              </div>
-              <div>
-                <dt>Klip yayımla ve kodla izle</dt>
-                <dd><strong>Akışa gönder</strong> ile klibini Klipler galerisinde paylaş. Bir arkadaşının gönderdiği klibi açmak için <strong>Klipler</strong> ekranındaki <strong>Klip kodu</strong> kutusunu kullan. İzlerken <kbd>Boşluk</kbd> oynat/duraklat, <kbd>Z</kbd> yavaş çekim ve <kbd>←</kbd> <kbd>→</kbd> 2 saniye sarma sağlar.</dd>
-              </div>
-            </dl>
-            <figure class="shot-frame" data-shot-title="Klip Editörü ve Maç Analizi">
-              <img src="../site/screens/clip-editor.png" width="1350" height="835" loading="lazy" alt="Maç Merkezi’nde zaman çizelgesi kesit seçimi ve maç analizi tablosu" />
-              <figcaption>
-                <span>Maç Merkezi klip kırpma aralığı ve oyuncu analiz tablosu.</span>
-                <button type="button" class="zoom-hint">Büyüt ↗</button>
-              </figcaption>
-            </figure>
-          </section>
-
-          <section class="doc-group" id="siralama">
-            <span class="section-kicker">02 / Sıralama &amp; Profil</span>
-            <h2>Sıralama ve profil</h2>
-            <p>Sıralamada dönem ve kategori seçerek oyuncuları karşılaştır. Profilinde maçlarını, gollerini, asistlerini ve toplam süreni tek yerde gör.</p>
-            <dl class="feature-details">
-              <div>
-                <dt>Dönem ve kategori filtreleri</dt>
-                <dd><strong>Son 7 gün</strong>, <strong>Son 30 gün</strong> veya <strong>Tüm zamanlar</strong> arasından seç. Genel puan, kazanma %, maç, galibiyet, gol, asist ve seviye kategorilerinde görünen ad veya <code>@kullanici</code> ile ara.</dd>
-              </div>
-              <div>
-                <dt>Gizlilik ve 37 başarım</dt>
-                <dd>İstatistiklerinin kimlere açık olacağını profil gizlilik ayarlarından belirle. Oynadıkça açılan 37 madalyadan istediğini vitrinine sabitle.</dd>
-              </div>
-            </dl>
-            <figure class="shot-frame" data-shot-title="Oyuncu Sıralaması">
-              <img src="../site/screens/leaderboard.png" width="1366" height="630" loading="lazy" alt="Haxora Sıralama ekranında genel puan, maç ve kazanma yüzdesi sütunları" />
-              <figcaption>
-                <span>Sıralama kategorileri, dönem seçici ve canlı oyuncu sayacı.</span>
-                <button type="button" class="zoom-hint">Büyüt ↗</button>
-              </figcaption>
-            </figure>
-          </section>
-
-          <section class="doc-group" id="odalar">
-            <span class="section-kicker">03 / Odalar &amp; Sosyal</span>
-            <h2>Odalar ve arkadaşlar</h2>
-            <dl class="feature-details">
-              <div>
-                <dt>Oda bulma ve otomatik katılma</dt>
-                <dd><strong>Odalar</strong> ekranında oda adıyla ara, favori listene dön, geçmiş odalarını gör veya elindeki oda bağlantısını yapıştır. Dolu odalarda <strong>otomatik katılmayı</strong> açarak yer açıldığında beklemeden bağlan.</dd>
-              </div>
-              <div>
-                <dt>Arkadaş listesi ve maç içi DM</dt>
-                <dd>Çevrimiçi arkadaşlarını takip et, tek tıkla odalarına katıl ve maçtan çıkmadan özel mesaj gönder. Gelen bildirimler sahanın üstünü kapatmayacak şekilde ayarlanabilir.</dd>
-              </div>
-              <div>
-                <dt>Yerel susturma</dt>
-                <dd>Rahatsız eden oyuncuyu yalnızca kendi ekranında sustur. Sohbeti bot üzerinden ileten odalarda da çalışır; diğer oyuncuları etkilemez.</dd>
-              </div>
-            </dl>
-          </section>
-
-          <section class="doc-group" id="antrenman">
-            <span class="section-kicker pitch">04 / Antrenman</span>
-            <h2>Antrenman</h2>
-            <p>Ana menüden <strong>Antrenman</strong> ekranını aç, üst çubuktan modunu seç ve yerel fizikle sıfır gecikmeli çalış.</p>
-            <dl class="feature-details">
-              <div>
-                <dt>Serbest mod</dt>
-                <dd>Top sürme, duvar pası ve şut açılarını çalış. Varsayılan Classic sahayla başla veya kendi <code>.hbs</code> saha dosyanı yükle. <kbd>F</kbd> topu ortalar, <kbd>R</kbd> pozisyonu sıfırlar.</dd>
-              </div>
-              <div>
-                <dt>Kaleci botu</dt>
-                <dd>Kaleyi savunan bota karşı şut ve bitiricilik çalış. Üst çubukta anlık <strong>Gol</strong> ve <strong>Kurtarış</strong> sayaçları güncellenir.</dd>
-              </div>
-              <div>
-                <dt>Pres botu</dt>
-                <dd>Üstüne baskı kuran rakibe karşı top saklama, çalım ve alan açma çalış.</dd>
-              </div>
-            </dl>
-            <figure class="shot-frame" data-shot-title="Antrenman — Kaleci Botu">
-              <img src="../site/screens/training.png" width="1264" height="695" loading="lazy" alt="Classic sahada Kaleci botu ile Haxora antrenman ekranı" />
-              <figcaption>
-                <span>Kaleci botu açıkken gol ve kurtarış sayaçları üst çubukta görünür.</span>
-                <button type="button" class="zoom-hint">Büyüt ↗</button>
-              </figcaption>
-            </figure>
-          </section>
-
-          <section class="doc-group" id="ayarlar">
-            <span class="section-kicker">05 / Görünüm &amp; Ayarlar</span>
-            <h2>Görünüm, performans ve bağlantılar</h2>
-            <dl class="feature-details">
-              <div>
-                <dt>Sade ve Normal görünüm</dt>
-                <dd>Sade görünümde maç kontrollerini skorbordun yanındaki menüden aç. Normal görünümde skorbord, mini harita ve maç araçlarını istediğin gibi düzenle.</dd>
-              </div>
-              <div>
-                <dt>Tema, efektler ve ayar paylaşım kodu</dt>
-                <dd>Açık veya koyu tema, vurgu rengi, top görünümü, attığın/yediğin gole ayrı görsel efektler ve tuşa bağlı avatar emojileri seç. Tüm görünüm ve tuş düzenini koda çevirip arkadaşına aktar.</dd>
-              </div>
-              <div>
-                <dt>Performans, Spotify ve Discord</dt>
-                <dd><strong>Ayarlar › Oyun › Performans</strong> bölümünden kare hızını ayarla. Spotify’ı resmî giriş ekranından bağlayıp alt-tab yapmadan şarkı kontrol et; Discord Rich Presence ile oyun durumunu profilinde göster.</dd>
-              </div>
-            </dl>
-          </section>
+  <main class="wrap" id="top">
+      <section id="mac-merkezi">
+        <h2>Maç Merkezi ve klipler</h2>
+        <div class="text">
+          <p>Maç Merkezi (Beta) ana menüden açılır. Oynadığın maçlar ve bilgisayarında sakladığın klipler ayrı sekmelerde durur.</p>
+          <figure>
+            <a href="../site/screens/match-center.png"><img src="../site/screens/match-center.png" width="1350" height="835" fetchpriority="high" alt="Haxora Maç Merkezi ekranında saha kaydı, oynatma çubuğu ve başarımlar" /></a>
+            <figcaption>Solda kayıtlı maçlar ve başarımlar, sağda oynatıcı.</figcaption>
+          </figure>
+          <h3>Maçı yeniden izle</h3>
+          <p><strong>Maçlar</strong> listesinden birini seç, <strong>Kayıt dosyası aç</strong> ile <code>.hbr2</code> yükle veya arkadaşının <code>MAC-XXXXXX</code> kodunu gir. Zaman çizelgesindeki gol işaretine tıklayınca o ana gidersin. Oynatıcının altında top hâkimiyeti, şut, xG, pas, kurtarış ve dokunuş sayıları yer alır.</p>
+          <h3>Klip kes</h3>
+          <p>Aralığı sarı tutamaçlarla veya <strong>Son 5 / 10 / 15 / 30 sn</strong> düğmeleriyle seç, <strong>Önizle</strong> ile kontrol et, <strong>Kaydet</strong> ile bilgisayarında tut. Maç sırasında <kbd>R</kbd> tuşu son 15 saniyeyi doğrudan kaydeder. Tuşu ve süreyi ayarlardan değiştirebilirsin.</p>
+          <figure>
+            <a href="../site/screens/clip-editor.png"><img src="../site/screens/clip-editor.png" width="1350" height="835" loading="lazy" alt="Maç Merkezi’nde klip aralığı seçimi ve maç analizi tablosu" /></a>
+            <figcaption>Klip aralığı ve maç analizi.</figcaption>
+          </figure>
+          <h3>Klip yayımla</h3>
+          <p><strong>Akışa gönder</strong> klibi Klipler galerisinde yayımlar, <strong>Paylaş</strong> klibin kodunu kopyalar. Galeride klipleri etikete ve döneme göre süzebilir, oy verip yorum yazabilirsin. Kodla gelen bir klibi açmak için sağ üstteki <strong>Klip kodu</strong> alanını kullan.</p>
+          <p>İzlerken <kbd>Boşluk</kbd> oynatır ve duraklatır, <kbd>Z</kbd> yavaş çekime alır, <kbd>←</kbd> ve <kbd>→</kbd> 2 saniye sarar.</p>
+          <figure>
+            <a href="../site/screens/clips.png"><img src="../site/screens/clips.png" width="1350" height="835" loading="lazy" alt="Haxora Klipler galerisi, etiket ve dönem filtreleri" /></a>
+            <figcaption>Klipler galerisi.</figcaption>
+          </figure>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section id="siralama">
+        <h2>Sıralama ve profil</h2>
+        <div class="text">
+          <p>Sıralama son 7 gün, son 30 gün veya tüm zamanlar için gösterilir. Genel puan, kazanma yüzdesi, maç, galibiyet, gol, asist ve seviyeye göre sıralayabilir, oyuncuları görünen adla ya da <code>@kullanici</code> ile arayabilirsin.</p>
+          <p>Profilinde maç, gol, asist ve toplam oyun süren bulunur. Açtığın başarımlardan (toplam 37 tane) istediklerini vitrine koyabilir, istatistiklerini kimlerin göreceğini gizlilik ayarlarından seçebilirsin.</p>
+          <figure>
+            <a href="../site/screens/leaderboard.png"><img src="../site/screens/leaderboard.png" width="1366" height="630" loading="lazy" alt="Haxora Sıralama ekranında genel puan, maç ve kazanma yüzdesi sütunları" /></a>
+            <figcaption>Sıralama ekranı.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="odalar">
+        <h2>Odalar ve arkadaşlar</h2>
+        <div class="text">
+          <h3>Oda bulma</h3>
+          <p>Oda adıyla ara, favorilerine veya geçmiş odalarına dön ya da oda bağlantısını yapıştır. Oda doluysa <strong>otomatik katılmayı</strong> aç, yer açılınca Haxora seni odaya bağlar.</p>
+          <h3>Arkadaşlar ve mesajlar</h3>
+          <p>Çevrimiçi arkadaşlarını görüp odalarına katılabilir, maçtan çıkmadan özel mesaj gönderebilirsin. Bildirimlerin yeri sahayı kapatmayacak şekilde ayarlanabilir.</p>
+          <h3>Yerel susturma</h3>
+          <p>Bir oyuncuyu yalnızca kendi ekranında susturursun, başkasını etkilemez. Sohbeti bot üzerinden ileten odalarda da çalışır.</p>
+        </div>
+      </section>
+
+      <section id="antrenman">
+        <h2>Antrenman</h2>
+        <div class="text">
+          <p>Antrenman kendi bilgisayarında çalışır, bu yüzden gecikme olmaz. Classic saha hazır gelir, kendi <code>.hbs</code> sahanı da yükleyebilirsin. <kbd>F</kbd> topu ortalar, <kbd>R</kbd> pozisyonları sıfırlar.</p>
+          <ul>
+            <li><strong>Serbest:</strong> top sürme, duvar pası ve şut açısı çalışmak için.</li>
+            <li><strong>Kaleci botu:</strong> kaleyi savunur. Gol ve kurtarış sayısı üst çubukta görünür.</li>
+            <li><strong>Pres botu:</strong> üstüne gelir. Top saklama ve çalım çalışmak için.</li>
+          </ul>
+          <figure>
+            <a href="../site/screens/training.png"><img src="../site/screens/training.png" width="1264" height="695" loading="lazy" alt="Classic sahada kaleci botu ile Haxora antrenman ekranı" /></a>
+            <figcaption>Kaleci botuyla antrenman.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="ayarlar">
+        <h2>Görünüm ve ayarlar</h2>
+        <div class="text">
+          <h3>Sade ve Normal görünüm</h3>
+          <p>Sade görünümde maç kontrolleri skorbordun yanındaki menüde toplanır. Normal görünümde skorbordu, mini haritayı ve maç araçlarını kendin düzenlersin.</p>
+          <h3>Tema ve efektler</h3>
+          <p>Açık veya koyu tema, vurgu rengi ve top görünümü seçebilirsin. Attığın ve yediğin gol için ayrı efekt atanır, istersen ikisi de kapanır. Bir tuşa emoji bağlarsan basılı tuttuğun sürece avatarın o emojiye dönüşür.</p>
+          <h3>Ayar kodu</h3>
+          <p>Görünüm ve tuş düzenini bir koda çevirip arkadaşına gönderebilirsin.</p>
+          <h3>Kare hızı</h3>
+          <p><strong>Ayarlar › Oyun › Performans</strong> bölümünden ayarlanır.</p>
+          <h3>Spotify ve Discord</h3>
+          <p>Spotify’ı kendi giriş ekranından bağla, maçtan çıkmadan şarkıyı başlat, duraklat veya geç. Discord Rich Presence oyun durumunu Discord profilinde gösterir.</p>
+        </div>
+      </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-row">
-        <div class="footer-brand">
-          <img src="../site/Haxora_Icon.png" width="24" height="24" alt="" />
-          <span>HAXORA · <a href="https://github.com/nycr0x">nycr0x</a></span>
-        </div>
-        <div class="footer-links">
-          <a href="../">Ana sayfa</a>
-          <a href="../kurulum/">Kurulum</a>
-          <a href="https://github.com/nycr0x/Haxora-haxball-client">GitHub</a>
-          <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Sürümler</a>
-          <a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Sorun bildir</a>
-          <a href="../en/" lang="en" hreflang="en">English</a>
-        </div>
-      </div>
-      <p class="footer-note">Haxora, HaxBall topluluğu için bağımsız olarak geliştirilmektedir; HaxBall ile resmî bir bağı yoktur. <a href="https://github.com/wxyz-abcd/node-haxball">node-haxball</a> üzerine kuruludur.</p>
-    </div>
+  <footer class="wrap foot">
+    <p>Haxora bağımsız bir projedir, HaxBall ile resmî bir bağı yoktur. <a href="https://github.com/wxyz-abcd/node-haxball">node-haxball</a> üzerine kurulu. Geliştiren: <a href="https://github.com/nycr0x">nycr0x</a></p>
+    <p><a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Sorun bildir</a> <button type="button" class="text-button" data-theme-toggle hidden>Koyu tema</button></p>
   </footer>
 
-  <script src="../site/home.js?v=34" defer></script>
+  <script src="../site/home.js?v=37" defer></script>
 </body>
 </html>
