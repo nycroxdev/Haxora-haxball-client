@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HaxBall FPS Boost: How to Fix Lag and Low FPS</title>
+<meta name="description" content="Why does HaxBall lag? Tell low FPS from high ping, then fix browser, Windows and game settings in order. Includes Haxora’s frame rate options." />
+<meta name="theme-color" content="#173247" />
+<link rel="canonical" href="https://nycroxdev.github.io/Haxora-haxball-client/en/haxball-fps-boost/" />
+<link rel="alternate" hreflang="tr" href="https://nycroxdev.github.io/Haxora-haxball-client/haxball-fps-artirma/" />
+<link rel="alternate" hreflang="en" href="https://nycroxdev.github.io/Haxora-haxball-client/en/haxball-fps-boost/" />
+<link rel="alternate" hreflang="x-default" href="https://nycroxdev.github.io/Haxora-haxball-client/en/haxball-fps-boost/" />
+<link rel="icon" href="../../site/favicon.ico" sizes="32x32" />
+<link rel="icon" href="../../site/icon-192.png" type="image/png" sizes="192x192" />
+<link rel="apple-touch-icon" href="../../site/icon-192.png" />
+<link rel="preload" href="../../site/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<meta property="og:site_name" content="Haxora" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:title" content="HaxBall FPS Boost: How to Fix Lag and Low FPS" />
+<meta property="og:description" content="Why does HaxBall lag? Tell low FPS from high ping, then fix browser, Windows and game settings in order. Includes Haxora’s frame rate options." />
+<meta property="og:url" content="https://nycroxdev.github.io/Haxora-haxball-client/en/haxball-fps-boost/" />
+<meta property="og:image" content="https://nycroxdev.github.io/Haxora-haxball-client/site/og-en.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Haxora room list and logo" />
+<meta name="twitter:card" content="summary_large_image" />
+<script>(function(){var t=null;try{t=localStorage.getItem("haxora-site-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)})()</script>
+<link rel="stylesheet" href="../../site/style.css?v=c8fa8942" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Haxora","item":"https://nycroxdev.github.io/Haxora-haxball-client/en/"},{"@type":"ListItem","position":2,"name":"FPS guide","item":"https://nycroxdev.github.io/Haxora-haxball-client/en/haxball-fps-boost/"}]},{"@type":"TechArticle","headline":"How to get more FPS in HaxBall","description":"Why does HaxBall lag? Tell low FPS from high ping, then fix browser, Windows and game settings in order. Includes Haxora’s frame rate options.","inLanguage":"en","datePublished":"2026-12-28","dateModified":"2026-12-28","image":"https://nycroxdev.github.io/Haxora-haxball-client/site/og-en.png","mainEntityOfPage":"https://nycroxdev.github.io/Haxora-haxball-client/en/haxball-fps-boost/","author":{"@type":"Person","name":"nycrox","url":"https://github.com/nycroxdev"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is more than 60 FPS useful on a 60 Hz display?","acceptedAnswer":{"@type":"Answer","text":"You won’t see more frames, but the frame you see is more recent and input delay drops slightly. The difference is small, and not worth it if it causes stutter."}},{"@type":"Question","name":"Does higher FPS lower my ping in HaxBall?","acceptedAnswer":{"@type":"Answer","text":"No. Ping depends on the route between your computer and the room host."}},{"@type":"Question","name":"Does Haxora raise FPS on every computer?","acceptedAnswer":{"@type":"Answer","text":"There’s no guarantee. It runs in its own window, so it doesn’t compete with other tabs, and you can remove the limit. The result still depends on your graphics card and processor."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="top">
+<div class="wrap top-row">
+<a class="brand" href="../../en/"><img src="../../site/icon-96.webp" width="40" height="40" alt="" /><span>HAXORA<small>HaxBall client</small></span></a>
+<a class="tool" href="../../haxball-fps-artirma/" lang="tr" hreflang="tr">Türkçe</a>
+<button class="tool" type="button" data-theme-toggle hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div>
+<nav class="tabs" aria-label="Pages"><div class="wrap"><a href="../../en/">Home</a><a href="../../en/features/">Features</a><a href="../../en/install/">Install</a><a href="../../en/haxball-fps-boost/" aria-current="page">FPS guide</a><a href="../../en/haxball-replays/">Replays</a><a href="https://github.com/nycroxdev/Haxora-haxball-client">GitHub</a></div></nav>
+</header>
+<main class="wrap" id="top">
+<section class="hero"><div class="hero-in"><div><ol class="crumb"><li><a href="../../en/">Haxora</a></li><li aria-current="page">FPS guide</li></ol><h1>How to get more FPS in HaxBall</h1><p>Lag comes from two different places: your computer draws frames too late, or your connection delivers data too late. Find out which one it is before you change anything.</p></div></div></section>
+<div class="doc"><nav class="toc" aria-label="On this page"><a href="#fps-or-ping">Is it FPS or ping?</a><a href="#browser">Check the browser</a><a href="#windows">Check Windows</a><a href="#haxora">Frame rate in Haxora</a><a href="#ping">If it’s your ping</a><a href="#faq">Questions</a></nav><div class="doc-body"><section class="panel sec" id="fps-or-ping"><h2>Is it FPS or ping?</h2><table><thead><tr><th>What you see</th><th>Most likely cause</th></tr></thead><tbody>
+<tr><td>Everything stutters, including your own player</td><td>FPS. Drawing can’t keep up.</td></tr>
+<tr><td>You move smoothly but the ball and other players jump</td><td>Network. Your ping is high or unstable.</td></tr>
+<tr><td>A short freeze every few seconds</td><td>A program in the background, or too much load.</td></tr>
+<tr><td>It only happens in one room</td><td>The host is far away or has a weak connection.</td></tr></tbody></table>
+<p>More FPS doesn’t lower your ping. If the problem is the network, skip to <a href="#ping">the ping section</a>.</p></section><section class="panel sec" id="browser"><h2>Check the browser</h2><ol><li><strong>Turn graphics acceleration on.</strong> In Chrome it’s under Settings › System. When it’s off, the processor does all the drawing.</li>
+<li><strong>Look at HaxBall’s video settings.</strong> Under Settings › Video, set FPS Limit to “None”. If your computer struggles, lower Resolution Scaling.</li>
+<li><strong>Close other tabs.</strong> Tabs that play video and some extensions share the graphics card.</li>
+<li><strong>Keep the game in its own window.</strong> Browsers slow down tabs you can’t see, so the game slows down when you switch tabs.</li></ol></section><section class="panel sec" id="windows"><h2>Check Windows</h2><ol><li><strong>Plug in your laptop.</strong> Graphics are often throttled on battery.</li>
+<li><strong>Check your refresh rate.</strong> Settings › System › Display › Advanced display. A 144 Hz monitor may still be set to 60 Hz.</li>
+<li><strong>Update your graphics driver</strong> from the NVIDIA, AMD or Intel site.</li>
+<li><strong>Try without recording and overlay programs.</strong> Screen recording and in-game overlays can lengthen frame times.</li></ol></section><section class="panel sec" id="haxora"><h2>Frame rate in Haxora</h2><p>Haxora runs the game in its own window and doesn’t slow it down in the background. All of these are under <strong>Settings › Performance</strong>.</p>
+<table><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Default frame rate</td><td>Draws at your display’s refresh rate. Start here.</td></tr>
+<tr><td>Unlimited frame rate</td><td>Goes above the refresh rate and shortens the time between a key press and the picture. It works your computer harder.</td></tr>
+<tr><td>FPS ceiling</td><td>A cap between 15 and 950. Set one with unlimited mode to keep heat and fan noise down.</td></tr>
+<tr><td>Render scale</td><td>Lowering it reduces the load on the graphics card and makes the picture slightly softer.</td></tr>
+<tr><td>Performance profile</td><td>Competitive keeps the interface as light as possible, Balanced is recommended, and Visuals first leaves the effects on.</td></tr></tbody></table>
+<p>If unlimited mode adds stutter, your computer can’t keep up. Set a ceiling or go back to the default. Evenly spaced frames look smoother than a high number that jumps around.</p>
+<p>During a match, <kbd>F8</kbd> opens a panel with frame time, 1% lows and network values in one place.</p>
+<figure><a class="shot" href="../../site/shots/performance-en.webp"><img src="../../site/shots/performance-en.webp" srcset="../../site/shots/performance-en-800.webp 800w, ../../site/shots/performance-en.webp 1002w" sizes="(max-width:860px) 100vw, 860px" width="1002" height="750" loading="lazy" decoding="async" alt="Haxora performance settings screen" /></a><figcaption>Settings › Performance.</figcaption></figure></section><section class="panel sec" id="ping"><h2>If it’s your ping</h2><ul><li>Use a cable instead of Wi-Fi.</li><li>Pick rooms close to you. Haxora sorts the room list by distance.</li><li>Don’t download, upload or stream while you play.</li><li>If everyone in the room jumps around, the host’s connection is the problem, so try another room.</li></ul></section><section class="panel faq" id="faq"><h2>Questions</h2><details><summary>Is more than 60 FPS useful on a 60 Hz display?</summary><p>You won’t see more frames, but the frame you see is more recent and input delay drops slightly. The difference is small, and not worth it if it causes stutter.</p></details><details><summary>Does higher FPS lower my ping in HaxBall?</summary><p>No. Ping depends on the route between your computer and the room host.</p></details><details><summary>Does Haxora raise FPS on every computer?</summary><p>There’s no guarantee. It runs in its own window, so it doesn’t compete with other tabs, and you can remove the limit. The result still depends on your graphics card and processor.</p></details></section></div></div>
+</main>
+<footer class="foot"><div class="wrap"><p>Haxora is an independent project with no official affiliation with HaxBall. Built on <a href="https://github.com/wxyz-abcd/node-haxball">node-haxball</a>. Made by <a href="https://github.com/nycroxdev">nycrox</a></p><nav aria-label="Footer links"><a href="https://github.com/nycroxdev/Haxora-haxball-client/releases">Releases</a><a href="https://github.com/nycroxdev/Haxora-haxball-client/issues">Report a problem</a><a href="https://github.com/nycroxdev/Haxora-haxball-client">GitHub</a></nav></div></footer>
+<script src="../../site/site.js?v=c8fa8942" defer></script>
+</body>
+</html>

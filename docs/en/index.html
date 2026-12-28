@@ -1,172 +1,86 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="google-site-verification" content="Now5xPxrOuB2wj3a2NfiiqLnlZWloico8uXRCIv5dWs" />
-  <title>Haxora: HaxBall Client for Windows</title>
-  <meta name="description" content="Free, ad-free HaxBall client for Windows. High FPS, match recording, clips, player leaderboard and bot training." />
-  <meta name="theme-color" content="#ffffff" />
-  <link rel="canonical" href="https://nycr0x.github.io/Haxora-haxball-client/en/" />
-  <link rel="alternate" hreflang="tr" href="https://nycr0x.github.io/Haxora-haxball-client/" />
-  <link rel="alternate" hreflang="en" href="https://nycr0x.github.io/Haxora-haxball-client/en/" />
-  <link rel="alternate" hreflang="x-default" href="https://nycr0x.github.io/Haxora-haxball-client/" />
-  <link rel="icon" href="../site/Haxora_Icon.png" type="image/png" />
-  <link rel="apple-touch-icon" href="../site/Haxora_Icon.png" />
-  <meta property="og:site_name" content="Haxora" />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Haxora: HaxBall Client for Windows" />
-  <meta property="og:description" content="Free, ad-free HaxBall client for Windows. High FPS, match recording, clips, player leaderboard and bot training." />
-  <meta property="og:url" content="https://nycr0x.github.io/Haxora-haxball-client/en/" />
-  <meta property="og:image" content="https://nycr0x.github.io/Haxora-haxball-client/site/screens/match-center.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <script>(function(){var t=null;try{t=localStorage.getItem("haxora-site-theme");}catch(e){}if(t!=="light"&&t!=="dark")t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);})();</script>
-  <link rel="stylesheet" href="../site/style.css?v=37" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Haxora","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","url":"https://nycr0x.github.io/Haxora-haxball-client/","downloadUrl":"https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe","inLanguage":"en","isAccessibleForFree":true,"description":"A free, independent HaxBall desktop client for Windows with high FPS, Match Center replays, clips, leaderboard, and training.","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="google-site-verification" content="Now5xPxrOuB2wj3a2NfiiqLnlZWloico8uXRCIv5dWs" />
+<title>Haxora: Free HaxBall Client for Windows</title>
+<meta name="description" content="Play HaxBall in its own window with an adjustable frame rate, automatic match recording, clips, a leaderboard and bot training. Free, no ads." />
+<meta name="theme-color" content="#173247" />
+<link rel="canonical" href="https://nycroxdev.github.io/Haxora-haxball-client/en/" />
+<link rel="alternate" hreflang="tr" href="https://nycroxdev.github.io/Haxora-haxball-client/" />
+<link rel="alternate" hreflang="en" href="https://nycroxdev.github.io/Haxora-haxball-client/en/" />
+<link rel="alternate" hreflang="x-default" href="https://nycroxdev.github.io/Haxora-haxball-client/en/" />
+<link rel="icon" href="../site/favicon.ico" sizes="32x32" />
+<link rel="icon" href="../site/icon-192.png" type="image/png" sizes="192x192" />
+<link rel="apple-touch-icon" href="../site/icon-192.png" />
+<link rel="preload" href="../site/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<meta property="og:site_name" content="Haxora" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:title" content="Haxora: Free HaxBall Client for Windows" />
+<meta property="og:description" content="Play HaxBall in its own window with an adjustable frame rate, automatic match recording, clips, a leaderboard and bot training. Free, no ads." />
+<meta property="og:url" content="https://nycroxdev.github.io/Haxora-haxball-client/en/" />
+<meta property="og:image" content="https://nycroxdev.github.io/Haxora-haxball-client/site/og-en.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Haxora room list and logo" />
+<meta name="twitter:card" content="summary_large_image" />
+<script>(function(){var t=null;try{t=localStorage.getItem("haxora-site-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)})()</script>
+<link rel="stylesheet" href="../site/style.css?v=c8fa8942" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://nycroxdev.github.io/Haxora-haxball-client/#site","name":"Haxora","url":"https://nycroxdev.github.io/Haxora-haxball-client/","inLanguage":["tr","en"]},{"@type":"SoftwareApplication","name":"Haxora","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","url":"https://nycroxdev.github.io/Haxora-haxball-client/en/","downloadUrl":"https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe","softwareVersion":"1.0.35","releaseNotes":"https://github.com/nycroxdev/Haxora-haxball-client/releases/latest","inLanguage":["tr","en"],"isAccessibleForFree":true,"description":"Play HaxBall in its own window with an adjustable frame rate, automatic match recording, clips, a leaderboard and bot training. Free, no ads.","featureList":["Adjustable frame rate","Automatic match recording and .hbr2 player","Clip cutting and sharing","Leaderboard and achievements","Bot training","English and Turkish interface"],"screenshot":["https://nycroxdev.github.io/Haxora-haxball-client/site/shots/rooms-en.webp","https://nycroxdev.github.io/Haxora-haxball-client/site/shots/match-center-en.webp","https://nycroxdev.github.io/Haxora-haxball-client/site/shots/training-en.webp"],"image":"https://nycroxdev.github.io/Haxora-haxball-client/site/icon-192.png","author":{"@type":"Person","name":"nycrox","url":"https://github.com/nycroxdev"},"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Haxora free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It’s free and has no ads."}},{"@type":"Question","name":"Can I play in the same rooms as people on the browser version?","acceptedAnswer":{"@type":"Answer","text":"Yes. Haxora connects to the same HaxBall rooms, and it doesn’t matter what the other players use."}},{"@type":"Question","name":"What is the account for?","acceptedAnswer":{"@type":"Answer","text":"Friends, private messages, settings sync and publishing clips. You don’t need one to join rooms and play."}},{"@type":"Question","name":"Does muting affect other players?","acceptedAnswer":{"@type":"Answer","text":"No. Messages from the player you mute are hidden only on your screen, and they aren’t told."}},{"@type":"Question","name":"How do I change the language?","acceptedAnswer":{"@type":"Answer","text":"Use the TR / EN button in the top bar or Settings › General. You don’t need to restart."}},{"@type":"Question","name":"Does Haxora see my Spotify password?","acceptedAnswer":{"@type":"Answer","text":"No. You sign in on Spotify’s own screen. Haxora only gets permission to play, pause and skip."}},{"@type":"Question","name":"Is there a Mac or Linux version?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. 64-bit Windows 10 and 11 are supported."}}]}]}</script>
 </head>
 <body>
-  <a class="skip-link" href="#top">Skip to content</a>
-
-  <header class="top">
-    <div class="wrap">
-      <div class="bar">
-        <a class="name" href="./"><img src="../site/Haxora_Icon.png" width="40" height="40" alt="" />Haxora</a>
-        <nav aria-label="Site">
-          <a href="#features">Features</a>
-          <a href="#install">Install</a>
-          <a data-release-link href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">Release notes</a>
-          <a href="https://github.com/nycr0x/Haxora-haxball-client">GitHub</a>
-          <a href="../" lang="tr" hreflang="tr">Türkçe</a>
-        </nav>
-      </div>
-      <div class="intro">
-        <div class="lead">
-          <h1 id="about">A HaxBall client for Windows</h1>
-          <p>Haxora runs <a href="https://www.haxball.com/play">HaxBall</a> in its own window instead of a browser tab. It’s free and has no ads. You can lift the frame rate cap, and the game doesn’t slow down when the window is in the background. You don’t need an account to join rooms and play.</p>
-        </div>
-        <div class="get">
-          <a class="download" href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">Download for Windows</a>
-          <p>Version <span data-release-version>1.0.35</span>, <span data-asset-size="Haxora-Setup.exe">99 MB</span><br />Windows 10 and 11, 64-bit<br /><a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip">Portable ZIP</a></p>
-        </div>
-      </div>
-      <a class="shot" href="../site/screens/match-center.png"><img src="../site/screens/match-center.png" width="1350" height="835" fetchpriority="high" alt="Haxora Match Center: recorded matches on the left, the pitch and playback bar on the right" /></a>
-    </div>
-  </header>
-
-  <main class="wrap" id="top">
-      <section id="features">
-        <h2>What’s in it?</h2>
-        <div class="text">
-          <ul>
-            <li>Adjustable frame rate</li>
-            <li>Match recording, a <code>.hbr2</code> player and match stats</li>
-            <li>Save the last 15 seconds as a clip with <kbd>R</kbd></li>
-            <li>Leaderboard, profile and 37 achievements</li>
-            <li>Training with keeper and press bots</li>
-            <li>Favourite rooms and auto-join for full rooms</li>
-            <li>Friends list and private messages during a match</li>
-            <li>Mute players on your screen only</li>
-            <li>Themes, ball skins, goal effects and avatar emojis on a key</li>
-            <li>Spotify controls and Discord Rich Presence</li>
-            <li>English and Turkish interface</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="install">
-        <h2>Install</h2>
-        <div class="text">
-          <div id="download"></div>
-          <ul id="release">
-            <li>Run <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">Haxora-Setup.exe</a>, then open Haxora from the Start menu.</li>
-            <li>To use it without installing, extract <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip">Haxora.zip</a> into any folder and run the <code>Haxora.exe</code> inside.</li>
-          </ul>
-          <p id="safety">If Windows says it “protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong>. The warning appears because Haxora has no paid code-signing certificate. Only download it from <a href="https://github.com/nycr0x/Haxora-haxball-client/releases">GitHub Releases</a>.</p>
-          <p>To check your download, compare its SHA-256 hash in PowerShell with the one in the <a data-release-link href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest">release notes</a>:</p>
-          <div class="command">
-            <code>Get-FileHash .\Haxora-Setup.exe -Algorithm SHA256</code>
-            <button type="button" class="text-button" data-copy="Get-FileHash .\Haxora-Setup.exe -Algorithm SHA256" hidden>Copy</button>
-          </div>
-        </div>
-      </section>
-
-      <section id="replays-and-clips">
-        <h2>Match Center and clips</h2>
-        <div class="text">
-          <p>With auto-recording on, your last 5 matches stay in Match Center (Beta). You can also open a local <code>.hbr2</code> file or a friend’s match with its <code>MAC-XXXXXX</code> code. Click a goal marker to jump to it. Possession, shots, xG, passes, saves and touches are listed under the player.</p>
-          <p>To cut a clip, drag the yellow handles or pick the last 5, 10, 15 or 30 seconds. Keep it on your computer, or publish it to the Clips gallery and send friends the code. The <kbd>R</kbd> key and the 15-second length can be changed in Settings.</p>
-          <p>While watching, <kbd>Space</kbd> plays and pauses, <kbd>Z</kbd> is slow motion, and <kbd>←</kbd> and <kbd>→</kbd> skip 2 seconds.</p>
-          <figure>
-            <a href="../site/screens/clip-editor.png"><img src="../site/screens/clip-editor.png" width="1350" height="835" loading="lazy" alt="Match Center with a selected clip range, possession bar and player stats table" /></a>
-            <figcaption>Selecting a clip range, with match stats below. Click to enlarge. Screenshots show the Turkish interface; English is built in.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="ranking-and-profile">
-        <h2>Leaderboard and profile</h2>
-        <div class="text">
-          <p>The leaderboard covers the last 7 days, the last 30 days or all time. Sort by overall rating, win rate, matches, wins, goals, assists or level, and search by display name or <code>@username</code>.</p>
-          <p>Your profile shows matches, goals, assists and total playtime. You choose which achievements to showcase and who can see your stats.</p>
-          <figure>
-            <a href="../site/screens/leaderboard.png"><img src="../site/screens/leaderboard.png" width="1366" height="630" loading="lazy" alt="Haxora leaderboard with rating, matches and win rate columns" /></a>
-            <figcaption>The leaderboard.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="rooms-and-training">
-        <h2>Rooms and training</h2>
-        <div class="text">
-          <p>Search rooms by name, paste a room link, or go back to favourites and recent rooms. If a room is full, turn on auto-join and Haxora connects you when a slot opens. You can see which friends are online, join their room and message them without leaving the match.</p>
-          <p>Training runs on your own computer, so there is no latency. Free practice is for dribbling and wall passes, the keeper bot defends the goal, and the press bot comes after the ball. You can load your own <code>.hbs</code> stadium. <kbd>F</kbd> centres the ball and <kbd>R</kbd> resets positions.</p>
-          <figure>
-            <a href="../site/screens/training.png"><img src="../site/screens/training.png" width="1264" height="695" loading="lazy" alt="Haxora training screen on the Classic stadium against the keeper bot" /></a>
-            <figcaption>Training against the keeper bot.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section>
-        <h2>Appearance and settings</h2>
-        <div class="text">
-          <p>Pick a light or dark theme, accent color and ball skin, and arrange the scoreboard and minimap. Simple view tucks the match controls into one menu; Normal view shows every tool. Goals you score and concede can have different effects, or none. Bind an emoji to a key and your avatar shows it while you hold the key.</p>
-          <p>You can export your look and key bindings as a code and send it to a friend. Frame rate is under <strong>Settings › Game › Performance</strong>.</p>
-        </div>
-      </section>
-
-      <section id="faq">
-        <h2>Questions</h2>
-        <div class="text">
-          <h3>What is the account for?</h3>
-          <p>Friends, private messages, settings sync and publishing clips. You don’t need one to play.</p>
-          <h3 id="language">How do I change the language?</h3>
-          <p>Use the <strong>TR / EN</strong> button in the top bar or <strong>Settings › General › Language</strong>. No restart needed.</p>
-          <h3>Does muting affect other players?</h3>
-          <p>No, it only hides messages on your screen. It also works in rooms that relay chat through a bot.</p>
-          <h3>How do I watch a friend’s clip?</h3>
-          <p>Open <strong>Clips</strong> from the main menu and paste the code into the <strong>Clip code</strong> field at the top right.</p>
-          <h3>Does Haxora see my Spotify password?</h3>
-          <p>No. You sign in on Spotify’s own screen. Haxora can only play, pause and skip.</p>
-          <h3>Is there a Mac or Linux version?</h3>
-          <p>Not at the moment. Only 64-bit Windows 10 and 11 are supported.</p>
-        </div>
-      </section>
-
-      <section id="report">
-        <h2>Report a problem</h2>
-        <div class="text">
-          <p><a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Open an issue on GitHub</a> with your Haxora version, the steps that cause the problem, and a screenshot or recording if you have one.</p>
-        </div>
-      </section>
-  </main>
-
-  <footer class="wrap foot">
-    <p>Haxora is an independent project and is not affiliated with HaxBall. Built on <a href="https://github.com/wxyz-abcd/node-haxball">node-haxball</a>. Made by <a href="https://github.com/nycr0x">nycr0x</a></p>
-    <p><a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Report a problem</a> <button type="button" class="text-button" data-theme-toggle hidden>Dark theme</button></p>
-  </footer>
-
-  <script src="../site/home.js?v=37" defer></script>
+<a class="skip" href="#top">Skip to content</a>
+<header class="top">
+<div class="wrap top-row">
+<a class="brand" href="../en/"><img src="../site/icon-96.webp" width="40" height="40" alt="" /><span>HAXORA<small>HaxBall client</small></span></a>
+<a class="tool" href="../" lang="tr" hreflang="tr">Türkçe</a>
+<button class="tool" type="button" data-theme-toggle hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div>
+<nav class="tabs" aria-label="Pages"><div class="wrap"><a href="../en/" aria-current="page">Home</a><a href="../en/features/">Features</a><a href="../en/install/">Install</a><a href="../en/haxball-fps-boost/">FPS guide</a><a href="../en/haxball-replays/">Replays</a><a href="https://github.com/nycroxdev/Haxora-haxball-client">GitHub</a></div></nav>
+</header>
+<main class="wrap" id="top">
+<section class="hero"><div class="hero-in"><div><h1 id="about">A HaxBall client for Windows</h1><p>Haxora opens HaxBall in its own window instead of a browser tab. You join the same rooms and play the same people. It’s free, has no ads, and you don’t need an account to play.</p></div><div class="get" id="download"><a class="btn" href="https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">Download for Windows</a><p>Version <span class="num" data-release-version>1.0.35</span>, <span class="num" data-asset-size="Haxora-Setup.exe">99 MB</span><br />Windows 10 and 11, 64-bit<br /><a href="https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora.zip">Portable ZIP</a></p></div></div></section>
+<a class="shot" href="../site/shots/rooms-en.webp"><img src="../site/shots/rooms-en.webp" srcset="../site/shots/rooms-en-800.webp 800w, ../site/shots/rooms-en.webp 1440w" sizes="(max-width:1150px) 100vw, 1120px" width="1440" height="900" fetchpriority="high" alt="Haxora room list with a search box, occupancy and distance columns, and favourites and performance on the right" /></a>
+<section class="panel" id="features"><h2>What’s in it?</h2>
+<ul class="rows">
+<li><b>Frame rate</b><span>Match your display or remove the limit. The game doesn’t slow down when the window is in the background.</span></li>
+<li><b>Room list</b><span>Search by name or paste a room link into the same box. Favourites, your last room, and auto-join for full rooms.</span></li>
+<li><b>Match Center</b><span>Your recent matches are recorded for you. Jump to a goal, then check possession, shots, xG and passes.</span></li>
+<li><b>Clips</b><span>Press <kbd>R</kbd> in a match to keep the last 15 seconds. Share the clip with a code or download it as a video.</span></li>
+<li><b>Training</b><span>Keeper and press bots, a tactics board, your own maps, and co-op sessions with a friend.</span></li>
+<li><b>Pitch styling</b><span>18 scoreboards, 8 stadiums, 8 ball skins, a minimap, team colours and goal effects.</span></li>
+<li><b>Leaderboard and profile</b><span>Weekly, monthly and all-time rankings, levels and 37 achievements.</span></li>
+<li><b>Friends</b><span>See which room they are in, join them, and message them without leaving the match.</span></li>
+<li><b>Integrations</b><span>Spotify controls and your game status on Discord.</span></li>
+</ul>
+<a class="foot-link" href="../en/features/">See how each one works on the features page</a>
+</section>
+<section class="panel split" id="replays-and-clips"><div class="copy"><h2>Watch your match again</h2>
+<p>Your last 5 matches stay in Match Center, and you can change that number. Markers on the timeline show goals, saves and lost balls.</p>
+<p>You can also open any <code>.hbr2</code> file, or send a match to a friend with a short code.</p>
+<p><a href="../en/haxball-replays/">How to watch HaxBall replays</a></p></div><a class="shot" href="../site/shots/match-center-en.webp"><img src="../site/shots/match-center-en.webp" srcset="../site/shots/match-center-en-800.webp 800w, ../site/shots/match-center-en.webp 1440w" sizes="(max-width:860px) 100vw, 860px" width="1440" height="900" loading="lazy" decoding="async" alt="Haxora Match Center with recorded matches and achievements on the left, and the pitch with a timeline marked with goals on the right" /></a></section>
+<section class="panel split flip" id="rooms-and-training"><div class="copy"><h2>Practise against bots</h2>
+<p>Training runs on your own computer, so there is no latency. Shoot at the keeper bot, shield the ball from the press bot, or load your own <code>.hbs</code> map.</p>
+<p>It also opens inside a room, so you can warm up until the match starts.</p></div><a class="shot" href="../site/shots/training-en.webp"><img src="../site/shots/training-en.webp" srcset="../site/shots/training-en-800.webp 800w, ../site/shots/training-en.webp 1040w" sizes="(max-width:860px) 100vw, 860px" width="1040" height="703" loading="lazy" decoding="async" alt="Haxora training on the Classic stadium against the keeper bot" /></a></section>
+<section class="panel split"><div class="copy"><h2>Set up the pitch your way</h2>
+<p>Change the scoreboard, stadium, ball and minimap from the lists in the lobby and see the result on the pitch straight away. There is a dark and a light theme.</p>
+<p>You can turn your look and key bindings into a code and give it to a friend.</p></div><a class="shot" href="../site/shots/lobby-en.webp"><img src="../site/shots/lobby-en.webp" srcset="../site/shots/lobby-en-800.webp 800w, ../site/shots/lobby-en.webp 1440w" sizes="(max-width:860px) 100vw, 860px" width="1440" height="900" loading="lazy" decoding="async" alt="Haxora in-room lobby with red and blue teams, spectators, match settings and pitch styling" /></a></section>
+<section class="panel" id="install"><h2>Install</h2>
+<ol class="steps" id="release">
+<li><b>Download</b>Get <a href="https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe">Haxora-Setup.exe</a>. If you’d rather not install, use the <a href="https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora.zip">ZIP version</a>.</li>
+<li id="safety"><b>Run it</b>If Windows shows a warning, click More info, then Run anyway. <a href="../en/install/#smartscreen">Why does it appear?</a></li>
+<li><b>Play</b>Pick your language and player name, then join a room from the list.</li>
+</ol></section>
+<section class="panel"><h2>Guides</h2><ul class="rows">
+<li><b><a href="../en/haxball-fps-boost/">HaxBall FPS boost</a></b><span>Find out what causes the lag, and which browser and Haxora settings actually help.</span></li>
+<li><b><a href="../en/haxball-replays/">Watching replays and making clips</a></b><span>What a <code>.hbr2</code> file is, how to open it, and how to cut a clip from it.</span></li>
+</ul></section>
+<section class="panel faq" id="faq"><h2>Questions</h2><details><summary>Is Haxora free?</summary><p>Yes. It’s free and has no ads.</p></details><details><summary>Can I play in the same rooms as people on the browser version?</summary><p>Yes. Haxora connects to the same HaxBall rooms, and it doesn’t matter what the other players use.</p></details><details><summary>What is the account for?</summary><p>Friends, private messages, settings sync and publishing clips. You don’t need one to join rooms and play.</p></details><details><summary>Does muting affect other players?</summary><p>No. Messages from the player you mute are hidden only on your screen, and they aren’t told.</p></details><details id="language"><summary>How do I change the language?</summary><p>Use the TR / EN button in the top bar or Settings › General. You don’t need to restart.</p></details><details><summary>Does Haxora see my Spotify password?</summary><p>No. You sign in on Spotify’s own screen. Haxora only gets permission to play, pause and skip.</p></details><details><summary>Is there a Mac or Linux version?</summary><p>Not at the moment. 64-bit Windows 10 and 11 are supported.</p></details></section>
+</main>
+<footer class="foot"><div class="wrap"><p>Haxora is an independent project with no official affiliation with HaxBall. Built on <a href="https://github.com/wxyz-abcd/node-haxball">node-haxball</a>. Made by <a href="https://github.com/nycroxdev">nycrox</a></p><nav aria-label="Footer links"><a href="https://github.com/nycroxdev/Haxora-haxball-client/releases">Releases</a><a href="https://github.com/nycroxdev/Haxora-haxball-client/issues">Report a problem</a><a href="https://github.com/nycroxdev/Haxora-haxball-client">GitHub</a></nav></div></footer>
+<script src="../site/site.js?v=c8fa8942" defer></script>
 </body>
 </html>

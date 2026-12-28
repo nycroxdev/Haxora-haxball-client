@@ -1,167 +1,109 @@
 <div align="center">
 
-<img src="docs/site/Haxora_Icon.png" width="84" height="84" alt="Haxora" />
+<img src="docs/site/icon-192.png" width="88" height="88" alt="Haxora logosu" />
 
-<h1>Haxora</h1>
+# Haxora
 
-<p><strong>Windows için ücretsiz ve bağımsız HaxBall masaüstü istemcisi.</strong><br />
-Tarayıcı kısıtlamaları olmadan yüksek FPS — Maç Merkezi kayıtları, anlık klipler, sıralama ve botlu antrenman tek uygulamada.</p>
+**Windows için ücretsiz HaxBall istemcisi.**<br />
+HaxBall kendi penceresinde: ayarlanabilir kare hızı, otomatik maç kaydı, klipler, sıralama ve botlu antrenman.
 
-<p>
-  <a href="README.md">English</a> &nbsp;·&nbsp; <strong>Türkçe</strong>
-</p>
+[English](README.md) · **Türkçe**
 
-<p>
-  <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest"><img src="https://img.shields.io/github/v/release/nycr0x/Haxora-haxball-client?label=s%C3%BCr%C3%BCm&style=flat-square&labelColor=1a3040&color=4f8fdf" alt="Güncel sürüm" /></a>
-  <a href="https://github.com/nycr0x/Haxora-haxball-client/releases"><img src="https://img.shields.io/github/downloads/nycr0x/Haxora-haxball-client/total?label=indirme&style=flat-square&labelColor=1a3040&color=4f8fdf" alt="Toplam indirme" /></a>
-  <a href="#kurulum"><img src="https://img.shields.io/badge/windows-10%20%2F%2011%20x64-4f8fdf?style=flat-square&labelColor=1a3040" alt="Windows 10 / 11 x64" /></a>
-</p>
+[![Son sürüm](https://img.shields.io/github/v/release/nycroxdev/Haxora-haxball-client?label=s%C3%BCr%C3%BCm&style=flat-square&labelColor=173247&color=4f8fbd)](https://github.com/nycroxdev/Haxora-haxball-client/releases/latest)
+[![İndirme](https://img.shields.io/github/downloads/nycroxdev/Haxora-haxball-client/total?label=indirme&style=flat-square&labelColor=173247&color=4f8fbd)](https://github.com/nycroxdev/Haxora-haxball-client/releases)
+[![Windows 10 ve 11, 64-bit](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-4f8fbd?style=flat-square&labelColor=173247)](#kurulum)
 
-<p>
-  <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe"><strong>Kurulum Dosyasını İndir</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip">Taşınabilir ZIP</a>
-  &nbsp;·&nbsp;
-  <a href="https://nycr0x.github.io/Haxora-haxball-client/">Web Sitesi</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Sorun Bildir</a>
-</p>
+**[Windows için indir](https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe)** · [Kurulumsuz ZIP](https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora.zip) · [Web sitesi](https://nycroxdev.github.io/Haxora-haxball-client/) · [Sorun bildir](https://github.com/nycroxdev/Haxora-haxball-client/issues)
 
-<br />
-
-<img src="docs/site/screens/match-center.png" alt="Haxora Maç Merkezi’nde saha kaydı, zaman çizelgesi ve başarımlar" width="900" />
+<img src="docs/site/shots/rooms-tr.webp" width="900" alt="Haxora oda listesi: arama, doluluk, uzaklık, favoriler ve performans özeti" />
 
 </div>
 
----
+## Nedir?
+
+Haxora, [HaxBall](https://www.haxball.com/play)’ı tarayıcı sekmesi yerine kendi penceresinde açar. Aynı odalara girer, aynı oyuncularla oynarsın. Ücretsiz, reklamsız ve oynamak için hesap istemez.
 
 ## Özellikler
 
-| Bölüm | Neler sunuyor |
+| | |
 | :--- | :--- |
-| **Performans** | HaxBall’ı kendi masaüstü penceresinde açar; kare hızı seçenekleri (*Ayarlar › Oyun › Performans*) ile yüksek FPS sunar. Pencere arka plana alınınca oyun yavaşlamaz. |
-| **Maç Merkezi (Beta)** | Son maçları otomatik kaydeder (varsayılan 5 maç), `.hbr2` kayıt dosyalarını açar, `MAC-XXXXXX` koduyla arkadaşının maçını yükler. Gol işaretlerine tek tıkla atlar; top hâkimiyeti, şut, xG, pas, kazanma, kurtarış ve dokunuş analizini 37 başarımla birlikte sunar. |
-| **Klipler ve Zaman Çizelgesi** | Maç sırasında `R` tuşuyla son 15 saniyeyi anında yakala (tuş ve süre özelleştirilebilir). Zaman çizelgesindeki tutamaçlar veya `5 / 10 / 15 / 30 sn` kısayollarıyla kesit al, yerelde sakla ya da etiket, oy, yorum ve paylaşım koduyla Klipler akışında yayımla. |
-| **Sıralama ve Profil** | Oyuncuları genel puan, kazanma %, maç, galibiyet, gol, asist ve seviyeye göre *Son 7 gün*, *Son 30 gün* veya *Tüm zamanlar* aralığında karşılaştır. Başarım vitrini ve istatistik gizliliğini profilinden yönet. |
-| **Antrenman** | Sıfır gecikmeli yerel fizikle üç mod: **Serbest**, **Kaleci botu** (canlı gol/kurtarış sayacı) ve **Pres botu**. Kendi `.hbs` saha dosyalarını da yükleyebilirsin. |
-| **Odalar ve Arkadaşlar** | Oda arama, bağlantıyla katılma, favori odalar, oda geçmişi ve dolu odalar için **otomatik katılma**. Çevrimiçi arkadaş listesi, arkadaşın odasına tek tıkla katılım ve sahayı kapatmayan maç içi özel mesaj bildirimleri. |
-| **Yerel Susturma** | İstemediğin oyuncuyu yalnızca kendi ekranında sustur. Diğer oyuncuları etkilemez ve sohbeti bot üzerinden ileten odalarda da çalışır. |
-| **Görünüm ve Ayar Kodu** | Açık/koyu tema, vurgu rengi, top görünümü, attığın/yediğin gole ayrı görsel efektler, tuşa bağlı emoji avatar tepkileri, Sade/Normal görünüm, skorbord ve mini harita ayarları. Tüm görünüm ve tuş düzenini koda çevirip paylaş. |
-| **Bağlantılar ve Dil** | Alt-tab yapmadan **Spotify** oynatma kontrolü (çal, duraklat, geç) ve **Discord Rich Presence**. Yeniden başlatmadan anlık **TR / EN** dil değişimi. |
+| **Kare hızı** | Ekranınla eşitle ya da sınırı kaldır. Pencere arka plandayken oyun yavaşlamaz. |
+| **Oda listesi** | Oda adını ara veya bağlantıyı aynı kutuya yapıştır. Favoriler, son girilen oda ve dolu odaya otomatik katılma. |
+| **Maç Merkezi** | Maçlarını kaydeder, son 5 tanesini saklar. Gole atla; topa sahip olma, şut, xG, pas ve kurtarışlara bak. Her `.hbr2` dosyasını açar. |
+| **Klipler** | Maçta `R` tuşu son 15 saniyeyi saklar. Kırp, kodla paylaş ya da WebM video olarak indir. |
+| **Antrenman** | Kaleci ve pres botu, taktik tahtası, pozisyon stüdyosu, kendi `.hbs` haritan ve ortak antrenman. |
+| **Saha tasarımı** | 18 skorbord, 8 stadyum, 8 top görünümü, mini harita, takım renkleri, gol efektleri, koyu ve açık tema. |
+| **Sıralama** | Haftalık, aylık ve genel sıralama, oyuncu profilleri, seviye ve 37 başarım. |
+| **Arkadaşlar** | Kim çevrimiçi, hangi odada gör; yanına katıl, maçtan çıkmadan mesajlaş. |
+| **Yerel susturma** | Bir oyuncunun mesajlarını yalnızca senin ekranında gizler. Sohbeti bot ileten odalarda da çalışır. |
+| **Bağlantılar** | Spotify kontrolü ve Discord Rich Presence. |
 
----
+Her özelliğin ekran görüntülü anlatımı [özellikler sayfasında](https://nycroxdev.github.io/Haxora-haxball-client/ozellikler/).
 
-## Ekran Görüntüleri
+## Ekran görüntüleri
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="docs/site/screens/clip-editor.png" alt="Klip Editörü ve Maç Analizi" />
-      <br /><sub><strong>Klip Editörü ve Maç Analizi</strong> — Sarı tutamaçlarla kesit al; top hâkimiyeti, şut, xG, pas ve kurtarış tablosunu incele.</sub>
-    </td>
-    <td width="50%">
-      <img src="docs/site/screens/clips.png" alt="Klipler Galerisi" />
-      <br /><sub><strong>Klipler Galerisi</strong> — Dönem ve etiketle filtrele, klavye kısayollarıyla izle, yorum yaz veya klip koduyla aç.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="docs/site/screens/leaderboard.png" alt="Oyuncu Sıralaması" />
-      <br /><sub><strong>Sıralama</strong> — Genel puan, kazanma oranı, gol, asist ve seviyeye göre dönemsel sıralama.</sub>
-    </td>
-    <td width="50%">
-      <img src="docs/site/screens/training.png" alt="Kaleci Botu ile Antrenman" />
-      <br /><sub><strong>Antrenman Modu</strong> — Serbest, Kaleci botu, Pres botu ve özel <code>.hbs</code> saha desteğiyle yerel fizik.</sub>
-    </td>
-  </tr>
-</table>
-
----
+| Maç Merkezi | Oda içi lobi |
+| :---: | :---: |
+| <img src="docs/site/shots/match-center-tr.webp" alt="Haxora Maç Merkezi’nde gol işaretleriyle HaxBall maç kaydı" /> | <img src="docs/site/shots/lobby-tr.webp" alt="Takımlar, maç ayarları ve saha tasarımıyla Haxora oda içi lobisi" /> |
+| **Antrenman** | **Sıralama** |
+| <img src="docs/site/shots/training-tr.webp" alt="Kaleci botuna karşı Haxora antrenmanı" /> | <img src="docs/site/shots/leaderboard-tr.webp" alt="Haxora oyuncu sıralaması" /> |
 
 ## Kurulum
 
-**Windows 10 veya 11 (64-bit)** gerektirir.
+64-bit **Windows 10 veya 11** gerekir.
 
-| Paket | İndir | Nasıl açılır |
-| :--- | :--- | :--- |
-| **Kurulum dosyası** *(önerilen)* | [`Haxora-Setup.exe`](https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe) | Kurulumu tamamla ve Başlat menüsünden **Haxora**’yı aç. |
-| **Taşınabilir paket** | [`Haxora.zip`](https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip) | İstediğin klasöre çıkar ve içindeki `Haxora.exe` dosyasını çalıştır. |
+1. [`Haxora-Setup.exe`](https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe) dosyasını indirip çalıştır. Kurmak istemezsen [`Haxora.zip`](https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora.zip) arşivini çıkar ve `Haxora.exe` dosyasını aç.
+2. Dilini ve oyuncu adını seç.
+3. Listeden bir odaya gir.
 
-[GitHub Sürümler](https://github.com/nycr0x/Haxora-haxball-client/releases/latest) sayfasında her iki paket için SHA-256 doğrulama değerleri paylaşılır. PowerShell ile kontrol etmek için:
+> [!NOTE]
+> Windows “bilgisayarınızı korudu” derse **Ek bilgi**, ardından **Yine de çalıştır** seçeneğine tıkla. Uyarı, Haxora’nın ücretli kod imzalama sertifikası olmadığı için çıkar. Programı yalnızca bu deponun [Sürümler](https://github.com/nycroxdev/Haxora-haxball-client/releases) sayfasından indir.
+
+<details>
+<summary>İndirdiğin dosyayı doğrula</summary>
+<br />
+
+Her sürümün notlarında iki dosyanın da SHA-256 özeti yazar. Seninkini PowerShell’de hesaplayıp karşılaştır:
 
 ```powershell
 Get-FileHash .\Haxora-Setup.exe -Algorithm SHA256
 ```
 
-> [!NOTE]
-> **Windows SmartScreen uyarısı:** Windows *"bilgisayarınızı korudu"* derse **Ek bilgi** → **Yine de çalıştır** yolunu izle.
-> Haxora ücretsiz ve bağımsız bir proje olduğu için ücretli kod imzalama sertifikası olmadan dağıtılır; Windows imzasız her uygulamada bu standart uyarıyı gösterir.
+</details>
 
-Detaylı bilgi için [Kurulum Rehberi](https://nycr0x.github.io/Haxora-haxball-client/kurulum/) sayfasına göz atabilirsin.
+## Kısayollar
 
----
-
-## Kısayollar ve Dil
-
-| Ekran | Tuş | İşlev |
+| Nerede | Tuş | Ne yapar |
 | :--- | :--- | :--- |
-| **Maç içi** | `R` | Son 15 saniyeyi *Maç Merkezi › Klipler* altına kaydeder (ayarlardan değişir) |
-| **Klip oynatıcı** | `Boşluk` / `Z` / `←` `→` | Oynat-duraklat / yavaş çekim / ±2 saniye sar |
-| **Antrenman** | `F` / `R` | Topu ortala / pozisyonları sıfırla |
+| Maç | `R` | Son 15 saniyeyi klip olarak saklar (tuş ve süre değişir) |
+| Maç | `F8` | Kare süresi ve ağ ölçümleri |
+| Her yerde | `F11` | Tam ekran |
+| Antrenman | `F` / `G` / `R` | Topu ortala / önüne getir / pozisyonları sıfırla |
+| Klipler | `Boşluk` / `Z` / `←` `→` | Oynat, duraklat / yavaş çekim / 2 saniye sar |
 
-Arayüz dilini ilk açılışta, ana menü üst çubuğundaki `TR / EN` düğmesinden ya da *Ayarlar › Genel › Dil* bölümünden anında değiştirebilirsin.
+## Rehberler
 
----
+- [HaxBall FPS nasıl artırılır?](https://nycroxdev.github.io/Haxora-haxball-client/haxball-fps-artirma/)
+- [HaxBall maç kaydı (.hbr2) nasıl izlenir, klip nasıl alınır?](https://nycroxdev.github.io/Haxora-haxball-client/haxball-mac-kaydi/)
 
-## Gizlilik ve Güvenlik
+## Sorular
 
-- **Tek resmî kaynak.** Haxora’yı yalnızca bu reponun [Releases](https://github.com/nycr0x/Haxora-haxball-client/releases) sayfasından indir.
-- **Oynamak için hesap gerekmez.** Odalara girme, antrenman ve yerel ayarlar giriş yapmadan çalışır. Hesap yalnızca arkadaş listesi, özel mesaj, ayar eşitleme ve klip paylaşımı içindir.
-- **Ayarların sende kalır.** Tema, tuş atamaları ve favori odalar bilgisayarında yerel olarak saklanır.
-- **Spotify OAuth.** Giriş işlemi doğrudan Spotify’ın kendi ekranından yapılır; Haxora şifreni görmez, yalnızca oynatmayı yönetir.
-- **İstemci tarafı mimari.** [node-haxball](https://github.com/wxyz-abcd/node-haxball) üzerine kuruludur; susturma gibi özellikler yalnızca senin ekranında çalışır.
+**Tarayıcıdan oynayanlarla aynı odada oynayabilir miyim?**<br />
+Evet. Haxora aynı HaxBall odalarına bağlanır.
 
----
+**Hesap ne işe yarıyor?**<br />
+Arkadaş listesi, özel mesaj, ayar eşitleme ve klip yayımlama için. Oynamak için gerekmez.
 
-## Sık Sorulanlar
+**Hangi veriyi gönderiyor?**<br />
+Maçtan sonra adsız bir akıcılık özeti gider: takılma sayısı, kare hızı modu ve donanım sınıfı. Ad, hesap ya da oda bilgisi içermez, *Ayarlar › Performans* bölümünden kapanır. Kayıtların, sen paylaşmadıkça bilgisayarında kalır.
 
-<details>
-<summary><strong>Susturma karşı tarafı etkiler mi?</strong></summary>
-<br />
-Hayır. Susturma yalnızca senin ekranında geçerlidir; bot üzerinden sohbet ileten odalarda da çalışır ve diğer oyuncuları etkilemez.
-</details>
+**Mac veya Linux sürümü var mı?**<br />
+Şu an yok.
 
-<details>
-<summary><strong>Ücretli mi, reklam var mı?</strong></summary>
-<br />
-Tamamen ücretsizdir ve içinde reklam yoktur.
-</details>
+## Geri bildirim
 
-<details>
-<summary><strong>Mac veya Linux sürümü var mı?</strong></summary>
-<br />
-Şu an yalnızca Windows 10 ve 11 (64-bit) desteklenmektedir.
-</details>
-
-<details>
-<summary><strong>Arkadaşımın gönderdiği klibi nasıl izlerim?</strong></summary>
-<br />
-Ana menüdeki <strong>Klipler</strong> ekranını aç ve sana gelen kodu sağ üstteki <strong>Klip kodu</strong> alanına yapıştır.
-</details>
+[GitHub’da bir konu aç](https://github.com/nycroxdev/Haxora-haxball-client/issues); Haxora sürümünü, sorunu tekrar oluşturma adımlarını ve varsa ekran görüntüsünü ekle.
 
 ---
 
-## Geri Bildirim
-
-Bir sorunla karşılaşırsan veya önerin varsa [GitHub’da konu aç](https://github.com/nycr0x/Haxora-haxball-client/issues) ve şunları ekle:
-
-- Kullandığın Haxora sürümü
-- Sorunu tekrar oluşturmak için adım adım yaptıkların
-- Varsa ekran görüntüsü veya kısa kayıt
-
----
-
-<div align="center">
-<sub>Haxora bağımsız bir topluluk projesidir; HaxBall ile resmî bir bağı, ortaklığı veya onayı yoktur.<br />
-<a href="https://github.com/wxyz-abcd/node-haxball">node-haxball</a> üzerine kurulu · <a href="https://github.com/nycr0x">nycr0x</a></sub>
-</div>
+<sub>Haxora bağımsız bir projedir, HaxBall ile resmî bir bağı yoktur. [node-haxball](https://github.com/wxyz-abcd/node-haxball) üzerine kurulu. Geliştiren: [nycrox](https://github.com/nycroxdev).</sub>

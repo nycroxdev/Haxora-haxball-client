@@ -1,165 +1,109 @@
 <div align="center">
 
-<img src="docs/site/Haxora_Icon.png" width="84" height="84" alt="Haxora" />
+<img src="docs/site/icon-192.png" width="88" height="88" alt="Haxora logo" />
 
-<h1>Haxora</h1>
+# Haxora
 
-<p><strong>A free, independent HaxBall desktop client for Windows.</strong><br />
-Higher FPS without browser throttling — with Match Center replays, instant clips, leaderboards, and bot training.</p>
+**A free HaxBall client for Windows.**<br />
+HaxBall in its own window, with an adjustable frame rate, automatic match recording, clips, a leaderboard and bot training.
 
-<p>
-  <strong>English</strong> &nbsp;·&nbsp; <a href="README.tr.md">Türkçe</a>
-</p>
+**English** · [Türkçe](README.tr.md)
 
-<p>
-  <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest"><img src="https://img.shields.io/github/v/release/nycr0x/Haxora-haxball-client?label=release&style=flat-square&labelColor=1a3040&color=4f8fdf" alt="Latest release" /></a>
-  <a href="https://github.com/nycr0x/Haxora-haxball-client/releases"><img src="https://img.shields.io/github/downloads/nycr0x/Haxora-haxball-client/total?label=downloads&style=flat-square&labelColor=1a3040&color=4f8fdf" alt="Total downloads" /></a>
-  <a href="#installation"><img src="https://img.shields.io/badge/windows-10%20%2F%2011%20x64-4f8fdf?style=flat-square&labelColor=1a3040" alt="Windows 10 / 11 x64" /></a>
-</p>
+[![Latest release](https://img.shields.io/github/v/release/nycroxdev/Haxora-haxball-client?label=release&style=flat-square&labelColor=173247&color=4f8fbd)](https://github.com/nycroxdev/Haxora-haxball-client/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/nycroxdev/Haxora-haxball-client/total?label=downloads&style=flat-square&labelColor=173247&color=4f8fbd)](https://github.com/nycroxdev/Haxora-haxball-client/releases)
+[![Windows 10 and 11, 64-bit](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-4f8fbd?style=flat-square&labelColor=173247)](#install)
 
-<p>
-  <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe"><strong>Download Installer</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip">Portable ZIP</a>
-  &nbsp;·&nbsp;
-  <a href="https://nycr0x.github.io/Haxora-haxball-client/en/">Website</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/nycr0x/Haxora-haxball-client/issues">Report an Issue</a>
-</p>
+**[Download for Windows](https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe)** · [Portable ZIP](https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora.zip) · [Website](https://nycroxdev.github.io/Haxora-haxball-client/en/) · [Report a problem](https://github.com/nycroxdev/Haxora-haxball-client/issues)
 
-<br />
-
-<img src="docs/site/screens/match-center.png" alt="Haxora Match Center with replay player, timeline, and achievements" width="900" />
+<img src="docs/site/shots/rooms-en.webp" width="900" alt="Haxora room list with search, occupancy, distance, favourites and a performance summary" />
 
 </div>
 
----
+## What is it?
+
+Haxora opens [HaxBall](https://www.haxball.com/play) in its own window instead of a browser tab. You join the same rooms and play the same people. It’s free, has no ads, and you don’t need an account to play.
 
 ## Features
 
-| Area | What it includes |
+| | |
 | :--- | :--- |
-| **Performance** | Runs HaxBall in its own desktop window with configurable frame rate options (*Settings › Game › Performance*). No browser tab overhead and no slowdown in the background. |
-| **Match Center (Beta)** | Auto-records recent matches (5 kept by default), imports `.hbr2` replay files, opens shared matches via `MAC-XXXXXX` codes, jumps directly to goal markers, and displays match analysis (possession, shots, xG, passes, tackles, saves, touches) alongside 37 achievements. |
-| **Clips & Timeline Editor** | Press `R` mid-match to capture the last 15 seconds (key and duration customizable). Trim segments with timeline handles or `5 / 10 / 15 / 30 s` presets, save locally, or publish to the Clips gallery with tags, voting, comments, and shareable clip codes. |
-| **Leaderboard & Profile** | Compare players by overall rating, win rate, matches, wins, goals, assists, and level across *Last 7 days*, *Last 30 days*, or *All time*. Manage your achievement showcase and profile privacy. |
-| **Training** | Zero-latency local physics with three modes: **Free practice**, **Keeper bot** (live goal/save counter), and **Press bot**. Supports loading custom `.hbs` stadium files. |
-| **Rooms & Friends** | Room search, direct link join, favourite rooms, room history, and **auto-join** queue for full rooms. Online friend list, one-click room join, and non-intrusive mid-match private messages. |
-| **Client-Side Muting** | Silence players on your screen only — does not affect anyone else and works even in rooms that relay chat through a bot. |
-| **Appearance & Share Codes** | Dark/light theme, accent colors, ball skins, separate score/concede goal effects, hold-to-show emoji avatar reactions, Simple/Normal view, scoreboard & minimap customization. Export and share your visual setup and key bindings with a code. |
-| **Integrations** | Built-in **Spotify** playback controls (play, pause, skip without alt-tabbing) and **Discord Rich Presence**. Instant **English / Turkish** language switching. |
+| **Frame rate** | Match your display or remove the limit. The game doesn’t slow down when the window is in the background. |
+| **Room list** | Search by name or paste a room link into the same box. Favourites, your last room, and auto-join for full rooms. |
+| **Match Center** | Records your matches and keeps the last 5 by default. Jump to goals, then check possession, shots, xG, passes and saves. Opens any `.hbr2` file. |
+| **Clips** | Press `R` in a match to keep the last 15 seconds. Trim it, share it with a code or download it as a WebM video. |
+| **Training** | Keeper and press bots, a tactics board, a scenario studio, your own `.hbs` maps, and co-op sessions. |
+| **Pitch styling** | 18 scoreboards, 8 stadiums, 8 ball skins, a minimap, team colours, goal effects, dark and light themes. |
+| **Leaderboard** | Weekly, monthly and all-time rankings, player profiles, levels and 37 achievements. |
+| **Friends** | See who is online and in which room, join them, and message them without leaving the match. |
+| **Local mute** | Hides a player’s messages on your screen only, even in rooms that relay chat through a bot. |
+| **Integrations** | Spotify controls and Discord Rich Presence. |
 
----
+Every feature is explained with screenshots on the [features page](https://nycroxdev.github.io/Haxora-haxball-client/en/features/).
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="docs/site/screens/clip-editor.png" alt="Clip Editor and Match Analysis" />
-      <br /><sub><strong>Clip Editor &amp; Match Analysis</strong> — Trim timeline segments and inspect possession, shots, xG, passes, and saves.</sub>
-    </td>
-    <td width="50%">
-      <img src="docs/site/screens/clips.png" alt="Community Clips Gallery" />
-      <br /><sub><strong>Clips Gallery</strong> — Filter by period and tag, watch with keyboard controls, comment, or open by clip code.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="docs/site/screens/leaderboard.png" alt="Player Leaderboard" />
-      <br /><sub><strong>Leaderboard</strong> — Filter by rating, win rate, goals, assists, or level across time periods.</sub>
-    </td>
-    <td width="50%">
-      <img src="docs/site/screens/training.png" alt="Training Mode against Keeper Bot" />
-      <br /><sub><strong>Training Mode</strong> — Local physics with Free practice, Keeper bot, Press bot, and custom <code>.hbs</code> stadiums.</sub>
-    </td>
-  </tr>
-</table>
+| Match Center | In-room lobby |
+| :---: | :---: |
+| <img src="docs/site/shots/match-center-en.webp" alt="HaxBall replay playing in Haxora Match Center with goal markers" /> | <img src="docs/site/shots/lobby-en.webp" alt="Haxora in-room lobby with teams, match settings and pitch styling" /> |
+| **Training** | **Leaderboard** |
+| <img src="docs/site/shots/training-en.webp" alt="Haxora training against the keeper bot" /> | <img src="docs/site/shots/leaderboard-en.webp" alt="Haxora player leaderboard" /> |
 
----
+## Install
 
-## Installation
+You need 64-bit **Windows 10 or 11**.
 
-Requires **Windows 10 or 11 (64-bit)**.
+1. Download [`Haxora-Setup.exe`](https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe) and run it. If you’d rather not install, extract [`Haxora.zip`](https://github.com/nycroxdev/Haxora-haxball-client/releases/latest/download/Haxora.zip) and run `Haxora.exe`.
+2. Pick your language and player name.
+3. Join a room from the list.
 
-| Package | Download | How to run |
-| :--- | :--- | :--- |
-| **Installer** *(recommended)* | [`Haxora-Setup.exe`](https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora-Setup.exe) | Run the installer, then launch **Haxora** from the Start menu. |
-| **Portable ZIP** | [`Haxora.zip`](https://github.com/nycr0x/Haxora-haxball-client/releases/latest/download/Haxora.zip) | Extract to any folder and run `Haxora.exe` directly. |
+> [!NOTE]
+> If Windows says it “protected your PC”, click **More info**, then **Run anyway**. The warning appears because Haxora has no paid code-signing certificate. Only download it from this repository’s [Releases](https://github.com/nycroxdev/Haxora-haxball-client/releases) page.
 
-Every release on [GitHub Releases](https://github.com/nycr0x/Haxora-haxball-client/releases/latest) publishes SHA-256 hashes for both files. Verify your download in PowerShell:
+<details>
+<summary>Verify your download</summary>
+<br />
+
+Each release lists the SHA-256 hash of both files. Calculate yours in PowerShell and compare:
 
 ```powershell
 Get-FileHash .\Haxora-Setup.exe -Algorithm SHA256
 ```
 
-> [!NOTE]
-> **Windows SmartScreen:** If Windows says it *"protected your PC"*, click **More info** → **Run anyway**.
-> Haxora is a free, independent project shipped without a paid code-signing certificate; Windows displays this standard warning for unsigned binaries.
+</details>
 
----
+## Shortcuts
 
-## Shortcuts & Language
-
-| Context | Shortcut | Action |
+| Where | Key | Action |
 | :--- | :--- | :--- |
-| **In-match** | `R` | Save the last 15 seconds to *Match Center › Clips* (configurable) |
-| **Clips player** | `Space` / `Z` / `←` `→` | Play or pause / slow-motion / seek ±2 seconds |
-| **Training** | `F` / `R` | Center the ball / reset positions |
+| Match | `R` | Save the last 15 seconds as a clip (key and length can be changed) |
+| Match | `F8` | Frame time and network measurements |
+| Anywhere | `F11` | Full screen |
+| Training | `F` / `G` / `R` | Centre the ball / bring it to you / reset positions |
+| Clips | `Space` / `Z` / `←` `→` | Play or pause / slow motion / skip 2 seconds |
 
-Switch between **English** and **Turkish** on first launch, from the `TR / EN` control in the top bar, or under *Settings › General › Language*. The switch applies immediately with no restart.
+## Guides
 
----
+- [How to get more FPS in HaxBall](https://nycroxdev.github.io/Haxora-haxball-client/en/haxball-fps-boost/)
+- [How to watch HaxBall replays (.hbr2) and make clips](https://nycroxdev.github.io/Haxora-haxball-client/en/haxball-replays/)
 
-## Privacy & Safety
+## Questions
 
-- **Single official source.** Only download Haxora from this repository’s [Releases](https://github.com/nycr0x/Haxora-haxball-client/releases) page.
-- **No account required to play.** Joining rooms, training, and local settings work without signing in. An account is only used for friends, DMs, settings sync, and clip publishing.
-- **Local storage.** Themes, key bindings, and favourite rooms are stored locally on your machine.
-- **Spotify OAuth.** Connection happens through Spotify’s own sign-in screen; Haxora never sees your password and only controls playback.
-- **Client-side architecture.** Built on [node-haxball](https://github.com/wxyz-abcd/node-haxball); client-side features like muting only affect your own screen.
+**Can I play with people who use the browser version?**<br />
+Yes. Haxora connects to the same HaxBall rooms.
 
----
+**What is the account for?**<br />
+Friends, private messages, settings sync and publishing clips. You don’t need one to play.
 
-## FAQ
+**What data does it send?**<br />
+After a match it sends an anonymous smoothness summary: stutter count, frame rate mode and hardware class, with no name, account or room. Turn it off under *Settings › Performance*. Recordings stay on your computer unless you share them.
 
-<details>
-<summary><strong>Does muting affect other players?</strong></summary>
-<br />
-No. Muting only hides messages on your screen, including in rooms where chat is relayed through a bot.
-</details>
-
-<details>
-<summary><strong>Is Haxora free? Are there ads?</strong></summary>
-<br />
-Completely free, with no ads.
-</details>
-
-<details>
-<summary><strong>Are macOS or Linux builds available?</strong></summary>
-<br />
-Currently only 64-bit Windows 10 and 11 are supported.
-</details>
-
-<details>
-<summary><strong>How do I open a clip shared by a friend?</strong></summary>
-<br />
-Open the <strong>Clips</strong> screen from the main menu and paste their clip code into the <strong>Clip code</strong> field at the top right.
-</details>
-
----
+**Is there a Mac or Linux version?**<br />
+Not at the moment.
 
 ## Feedback
 
-Found a bug or have a suggestion? [Open an issue](https://github.com/nycr0x/Haxora-haxball-client/issues) and include:
-
-- Your Haxora version
-- Steps to reproduce the issue
-- A screenshot or short recording if relevant
+[Open an issue](https://github.com/nycroxdev/Haxora-haxball-client/issues) with your Haxora version, the steps that cause the problem, and a screenshot or recording if you have one.
 
 ---
 
-<div align="center">
-<sub>Haxora is an independent community project with no official affiliation with HaxBall.<br />
-Built on <a href="https://github.com/wxyz-abcd/node-haxball">node-haxball</a> · Maintained by <a href="https://github.com/nycr0x">nycr0x</a></sub>
-</div>
+<sub>Haxora is an independent project with no official affiliation with HaxBall. Built on [node-haxball](https://github.com/wxyz-abcd/node-haxball). Made by [nycrox](https://github.com/nycroxdev).</sub>
